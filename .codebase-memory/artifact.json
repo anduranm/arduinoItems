@@ -1,11 +1,11 @@
 {
     "schema_version": 2,
-    "commit": "3fca4809e78f571f69ad5fa4d40a7dc3044b11a1",
-    "indexed_at": "2026-12-11T04:37:19Z",
-    "project": "arduinoItems",
+    "commit": "998b52fb064e7a73668dbe36a3b2064ff79a8ee4",
+    "indexed_at": "2026-12-29T08:03:47Z",
+    "project": "arduinoitems",
     "nodes": 133,
     "edges": 139,
-    "original_size": 2293760,
-    "compressed_size": 44251,
-    "compression_level": 3
+    "original_size": 1703936,
+    "compressed_size": 35013,
+    "compression_level": 9
 }
